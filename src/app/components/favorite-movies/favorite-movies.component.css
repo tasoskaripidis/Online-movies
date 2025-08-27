@@ -1,0 +1,101 @@
+.favorites-page {
+  background-color: rgba(2, 2, 60, 0.975);
+  min-height: 100vh;
+  height: auto;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  border-bottom: 2px solid white;
+}
+
+h3 {
+  color: white;
+  padding: 1rem;
+}
+
+h3 span {
+  color: gold;
+  margin: 0.4rem;
+}
+
+button span {
+  color: red;
+  font-size: 1.3rem;
+}
+
+section {
+  display: flex;
+  align-items: left;
+  flex-direction: column;
+  row-gap: 1rem;
+  margin-top: 2rem;
+}
+li {
+  color: white;
+  padding: 1rem;
+}
+
+li span {
+  color: red;
+  text-transform: capitalize;
+}
+
+.favorites-grid {
+  display: grid;
+  grid-template-columns: 300px;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.movie-card {
+  width: 300px;
+}
+
+.movie-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-content: center;
+}
+
+.favorites-grid ul {
+  width: 300px;
+  padding: 1rem;
+  margin: 1rem;
+  text-align: center;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px,
+    rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+}
+
+.favimg {
+  object-fit: cover;
+  width: auto;
+}
+
+.removeBtn {
+  color: red;
+  font-size: 1rem;
+  border: 1px solid red;
+  padding: 0.4rem;
+  border-radius: 4px;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 630px) {
+  .movie-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+  }
+}
+@media screen and (min-width: 930px) {
+  .movie-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: center;
+  }
+}

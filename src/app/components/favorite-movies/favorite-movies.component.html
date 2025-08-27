@@ -1,0 +1,31 @@
+<div class="favorites-page">
+  <header class="favorites-header">
+    <h3>
+      <span><i class="fa-solid fa-star"></i></span>My Favorite Movies
+    </h3>
+    <button (click)="closeBtn()" class="close-btn">
+      <span><i class="fa-solid fa-x"></i></span>
+    </button>
+  </header>
+
+  <section class="favorites-grid">
+    <div class="movie-card">
+      <ul *ngFor="let movie of otherMovies; let i = index">
+        <button class="removeBtn" (click)="removeMovie(i)">remove</button>
+        <li>
+          <span>title:</span>{{ movie.movie }}
+          <img class="favimg" [src]="movie.poster" alt="img" />
+        </li>
+      </ul>
+    </div>
+    <div class="movie-card">
+      <ul *ngFor="let movie of spiderMovies; let i = index">
+        <button class="removeBtn" (click)="removeSpiderMovies(i)">
+          remove
+        </button>
+        <li><span>title:</span>{{ movie["#TITLE"] }}</li>
+        <img class="favimg" [src]="movie['#IMG_POSTER']" alt="img" />
+      </ul>
+    </div>
+  </section>
+</div>

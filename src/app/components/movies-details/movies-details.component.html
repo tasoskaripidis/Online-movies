@@ -1,0 +1,39 @@
+<app-nav-details></app-nav-details>
+<div class="details">
+  <div *ngIf="currentType?.type === 'other'" class="movies-details">
+    <img [src]="movie?.poster" [alt]="movie?.movie" />
+    <div class="more-details">
+      <div>
+        <h4><span>title:</span>{{ movie?.movie }}-{{ movie?.year }}</h4>
+      </div>
+      <div>
+        <p><span>director:</span>{{ movie?.director }}</p>
+        <p><span>release_date:</span>{{ movie?.release_date }}</p>
+        <button (click)="addToFavoritesBtn()">
+          <span>add to favorites:</span><i class="fa-solid fa-heart"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="currentType?.type === 'spiderman'" class="movies-details">
+    <img [src]="movie2?.['#IMG_POSTER']" [alt]="movie2?.['#IMG_POSTER']" />
+    <div class="more-details">
+      <div>
+        <h4>
+          <span>title:</span>{{ movie2?.['#TITLE'] }}-{{
+            movie2?.['#YEAR']
+          }}
+        </h4>
+      </div>
+      <div>
+        <p><span>actors:</span>{{ movie2?.['#ACTORS'] }}</p>
+        <p><span>release_date:</span>{{ movie2?.['#AKA'] }}</p>
+        <p><span>imdb:</span>{{ movie2?.['#IMDB_URL'] }}</p>
+        <button (click)="addToFavoritesSpidermanBtn()">
+          <span>add to favorites:</span><i class="fa-solid fa-heart"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

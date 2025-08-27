@@ -1,0 +1,45 @@
+input {
+  padding: 0.4rem;
+  border-radius: 4px;
+  width: 240px;
+  border: none;
+  background-color: white;
+  margin-right: 1rem;
+}
+
+.inputColor {
+  background-color: red;
+}
+@media screen and (min-width: 650px) {
+  .list {
+    display: none;
+  }
+  input {
+    padding: 0.4rem;
+    border-radius: 4px;
+    width: 170px;
+    border: none;
+    background-color: white;
+    margin-right: 1rem;
+  }
+}
+
+@media screen and (min-width: 1220px) {
+  .list {
+    display: none;
+  }
+  input {
+    padding: 0.4rem;
+    border-radius: 4px;
+    width: 200px;
+    border: none;
+    background-color: white;
+    margin-right: 1rem;
+  }
+}
+
+.inputUpdate {
+  color: red(2, 2, 60, 0.975);
+  transition: 1s linear;
+  font-weight: 400;
+}

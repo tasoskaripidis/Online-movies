@@ -1,0 +1,85 @@
+<div class="movies">
+  <ul>
+    <li><button (click)="otherMovies()">others</button></li>
+    <li><button (click)="spiderMovies()">spiderman</button></li>
+    <li><button (click)="allMovies()">all</button></li>
+  </ul>
+
+  @if(showAllmovies){
+  <main>
+    <ul *ngIf="otherMoviesList.length > 0" class="others">
+      <li *ngFor="let movie of filteredOtherMovies">
+        <div class="movie" (click)="detailsOtherMovies(movie)">
+          <img
+            (click)="detailsOtherMovies(movie)"
+            class="img"
+            [src]="movie.poster"
+            [alt]="movie.poster"
+          />
+        </div>
+      </li>
+    </ul>
+
+    <ul *ngIf="spiderMoviesList.length > 0" class="spider">
+      <li *ngFor="let movie of filteredSpiderMovies">
+        <div class="movie" (click)="detailsSpaiderMovies(movie)">
+          <img
+            (click)="detailsSpaiderMovies(movie)"
+            [src]="movie['#IMG_POSTER']"
+            [alt]="movie['#TITLE']"
+          />
+        </div>
+      </li>
+    </ul>
+
+    @if( filteredOtherMovies.length <= 0 && filteredSpiderMovies.length <=0){
+    <p *ngIf="activeMessage ? 'alertMessage' : ''" class="alertMessage">
+      We could not find any matching movies. Try different filters or another
+      title!
+    </p>
+    }
+  </main>
+  } @if(showOther){
+  <main>
+    <ul class="others">
+      <li *ngFor="let movie of filteredOtherMovies">
+        <div class="movie" (click)="detailsOtherMovies(movie)">
+          <img
+            (click)="detailsOtherMovies(movie)"
+            class="img"
+            [src]="movie.poster"
+            [alt]="movie.poster"
+          />
+        </div>
+      </li>
+    </ul>
+    @if(filteredSpiderMovies.length <= 0){
+    <p *ngIf="activeMessage ? 'alertMessage' : ''" class="alertMessage">
+      We could not find any matching movies. Try different filters or another
+      title!
+    </p>
+    }
+  </main>
+  } @if(showSpider){
+  <main>
+    <ul class="spider">
+      <li *ngFor="let movie of filteredSpiderMovies">
+        <div class="movie" (click)="detailsSpaiderMovies(movie)">
+          <img
+            (click)="detailsSpaiderMovies(movie)"
+            [src]="movie['#IMG_POSTER']"
+            [alt]="movie['#TITLE']"
+          />
+        </div>
+      </li>
+    </ul>
+
+    @if(filteredSpiderMovies && filteredOtherMovies.length <= 0){
+    <p *ngIf="activeMessage ? 'alertMessage' : ''" class="alertMessage">
+      We could not find any matching movies. Try different filters or another
+      title!
+    </p>
+    }
+  </main>
+  }
+</div>

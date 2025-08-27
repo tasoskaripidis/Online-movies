@@ -1,0 +1,40 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgba(2, 2, 60, 0.975);
+  padding: 1rem;
+  border-bottom: 2px solid white;
+  position: relative;
+  height: 100px;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 10px;
+  color: white;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.title span {
+  font-size: 1.6rem;
+  color: red;
+}
+
+.listItems li {
+  color: white;
+  margin-right: 1rem;
+  font-size: 1.3rem;
+  text-transform: capitalize;
+}
+.listItems a {
+  margin-right: 1rem;
+}
+.listItems li:hover {
+  color: red;
+  transition: 0.3s ease-in-out;
+}

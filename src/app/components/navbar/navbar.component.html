@@ -1,0 +1,44 @@
+<div class="navbar">
+  <div class="title">
+    <span><i class="fa-solid fa-film"></i></span>
+    <h1>popcorn</h1>
+  </div>
+  <div class="theList">
+    <!-- big screen -->
+
+    <div class="navList">
+      <ul class="navlistItems">
+        <li (click)="closeList()"><a routerLink="/">home</a></li>
+        <li (click)="closeList()">
+          <a routerLink="favorite">favorites</a>
+        </li>
+        <li><app-search-bar></app-search-bar></li>
+      </ul>
+    </div>
+    <div>
+      @if(openList){
+      <button (click)="burgerBtn()" class="burgerBtn">
+        <i class="fa-solid fa-list"></i>
+      </button>
+      } @if(!openList ){
+      <button (click)="closeBtn()" class="burgerBtn">
+        <i class="fa-solid fa-x"></i>
+      </button>
+      }
+    </div>
+  </div>
+</div>
+
+<!-- small screen -->
+@if(!openList ){
+<div class="list">
+  <ul class="listItems">
+    <li (click)="closeList()"><a routerLink="/">home</a></li>
+    <li (click)="closeList()">
+      <a routerLink="favorite">favorite-movies</a>
+    </li>
+    <li><app-search-bar></app-search-bar></li>
+  </ul>
+</div>
+
+}

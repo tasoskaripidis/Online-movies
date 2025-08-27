@@ -1,0 +1,161 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgba(2, 2, 60, 0.975);
+  padding: 1rem;
+  border-bottom: 2px solid white;
+  position: relative;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 10px;
+  color: white;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.title span {
+  font-size: 1.6rem;
+  color: red;
+}
+
+.theList button {
+  color: red;
+  font-size: 1.3rem;
+}
+
+.list ul {
+  background-color: transparent;
+  z-index: 1000;
+  position: sticky;
+  scroll-behavior: smooth;
+}
+
+.list li {
+  text-align: right;
+  width: 100vw;
+  padding: 0.7rem;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+  border: 1px solid transparent;
+}
+
+.list a:hover {
+  color: red;
+  transition: 1s linear;
+  border-bottom: 1px solid white;
+}
+
+.listItems li {
+  color: white;
+  margin-right: 2rem;
+}
+.listItems a {
+  margin-right: 1rem;
+}
+
+.navList {
+  display: none;
+}
+
+@media screen and (min-width: 740px) {
+  .navList {
+    display: block;
+  }
+
+  .theList button {
+    color: red;
+    font-size: 1.3rem;
+    margin-right: 1.2rem;
+    display: none;
+  }
+
+  .list {
+    display: none;
+  }
+
+  .navlistItems {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    text-transform: capitalize;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    width: 400px;
+  }
+}
+
+@media screen and (min-width: 840px) {
+  .navList {
+    display: block;
+  }
+
+  .theList button {
+    color: red;
+    font-size: 1.3rem;
+    margin-right: 1.2rem;
+    display: none;
+  }
+
+  .list {
+    display: none;
+  }
+
+  .navlistItems {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    text-transform: capitalize;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    width: 500px;
+  }
+
+  .navlistItems li:hover {
+    color: red;
+    transition: 0.3s ease-in-out;
+  }
+}
+@media screen and (min-width: 1220px) {
+  .navList {
+    display: block;
+  }
+
+  .theList button {
+    color: red;
+    font-size: 1.3rem;
+    margin-right: 1.2rem;
+    display: none;
+  }
+
+  .list {
+    display: none;
+  }
+
+  .navlistItems {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    text-transform: capitalize;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    width: 600px;
+  }
+  .navlistItems li {
+    font-size: 1.4rem;
+  }
+  .navlistItems li:hover {
+    color: red;
+    transition: 0.3s ease-in-out;
+  }
+}

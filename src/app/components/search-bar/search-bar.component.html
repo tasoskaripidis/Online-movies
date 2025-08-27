@@ -1,0 +1,11 @@
+<div class="search">
+  <input
+    class="inputText"
+    type="text"
+    (input)="searchMovie($event)"
+    placeholder="take a look..!"
+    [style.color]="showStyles ? 'rgba(2, 2, 60, 0.975)' : ''"
+    [style.transition]="showStyles ? '1s linear' : ''"
+    [style.background]="showStyles ? 'red' : ''"
+  />
+</div>

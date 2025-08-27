@@ -59,7 +59,7 @@ export class MovieCardComponent implements OnInit {
 
   get filteredOtherMovies(): description[] {
     return this.otherMoviesList.filter((item) =>
-      item.movie.toLowerCase().includes(this.filterSearch.toLowerCase())
+      item.movie.toLowerCase().includes(this.filterSearch.toLowerCase() || '')
     );
   }
 
@@ -67,7 +67,7 @@ export class MovieCardComponent implements OnInit {
     return this.spiderMoviesList.filter((item) => {
       return item['#TITLE']
         .toLowerCase()
-        .includes(this.filterSearch.toLowerCase());
+        .includes(this.filterSearch.toLowerCase() || '');
     });
   }
 

@@ -55,7 +55,6 @@ export class MoviesDetailsComponent implements OnInit {
   }
   addToFavoritesSpidermanBtn() {
     this.apiService.addToFavorites2(this.movie2);
-
     // clear the search input
     this.filterApi.setFilter('');
   }

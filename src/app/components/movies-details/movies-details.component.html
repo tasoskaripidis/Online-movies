@@ -29,7 +29,7 @@
       <div>
         <p><span>actors:</span>{{ movie2?.['#ACTORS'] }}</p>
         <p><span>release_date:</span>{{ movie2?.['#AKA'] }}</p>
-        <p><span>imdb:</span>{{ movie2?.['#IMDB_URL'] }}</p>
+        <p class="imdbLink"><span>imdb:</span>{{ movie2?.['#IMDB_URL'] }}</p>
         <button (click)="addToFavoritesSpidermanBtn()">
           <span>add to favorites:</span><i class="fa-solid fa-heart"></i>
         </button>

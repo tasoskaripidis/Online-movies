@@ -47,7 +47,7 @@ export class MovieCardComponent implements OnInit {
       }, 1000);
     });
 
-    this.filterApi.filtetSpider$.subscribe((value) => {
+    this.filterApi.filterSpider$.subscribe((value) => {
       this.filterSearch = value;
       setTimeout(() => {
         this.activeMessage = true;

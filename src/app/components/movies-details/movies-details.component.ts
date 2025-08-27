@@ -8,6 +8,7 @@ import {
 } from '../../service/api.service';
 import { NgIf } from '@angular/common';
 import { Router } from '@angular/router';
+import { FilterService } from '../../service/filter.service';
 
 @Component({
   selector: 'app-movies-details',
@@ -19,12 +20,15 @@ export class MoviesDetailsComponent implements OnInit {
   movie: description | null = null;
   movie2: descriptionSpiderman | null = null;
   currentType: detailsMovies | null = null;
-  constructor(private apiService: ApiService, private route: Router) {}
+  constructor(
+    private apiService: ApiService,
+    private route: Router,
+    private filterApi: FilterService
+  ) {}
 
   ngOnInit(): void {
     this.apiService.movieDetail$.subscribe((movie) => {
       this.movie = movie;
-      this.reload();
     });
 
     this.apiService.movieDetail2$.subscribe((movie) => {
@@ -46,8 +50,13 @@ export class MoviesDetailsComponent implements OnInit {
 
   addToFavoritesBtn() {
     this.apiService.addToFavorites(this.movie);
+    // clear the search input
+    this.filterApi.setFilter('');
   }
   addToFavoritesSpidermanBtn() {
     this.apiService.addToFavorites2(this.movie2);
+
+    // clear the search input
+    this.filterApi.setFilter('');
   }
 }

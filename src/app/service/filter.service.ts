@@ -11,7 +11,7 @@ export class FilterService {
   filter$ = this.filterOtherMovies.asObservable();
 
   private filterSpiderMovies = new BehaviorSubject<string>('');
-  filtetSpider$ = this.filterOtherMovies.asObservable();
+  filterSpider$ = this.filterOtherMovies.asObservable();
 
   setFilter(value: string) {
     this.filterOtherMovies.next(value);
